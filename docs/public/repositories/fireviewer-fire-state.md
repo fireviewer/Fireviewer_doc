@@ -10,7 +10,7 @@ Calcul déterministe Part.4, profils de fusion, calibration et évaluation.
 
 ## État documenté au 19 septembre 2026
 
-Actif — package v0.1.2. La baseline Part.4 documentée reste non calibrée pour publication autonome.
+Actif — package `fireviewer_fire_state` v0.1.3 déclaré dans `pyproject.toml`. La baseline Part.4 documentée reste non calibrée pour publication autonome.
 
 ## Entrées
 

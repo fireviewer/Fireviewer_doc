@@ -2,7 +2,7 @@
 
 ## Objet
 
-FIRE-VIEWER développe des ressources ouvertes de **culture du risque, mémoire territoriale, documentation et recherche** autour des incendies de végétation. L'objectif n'est pas de concurrencer les services de sécurité civile : le projet vise à rendre les événements plus compréhensibles, vérifiables et réutilisables après leur survenue.
+FIRE-VIEWER développe et documente des ressources de **culture du risque, mémoire territoriale, documentation et recherche** autour des incendies de végétation. L'objectif n'est pas de concurrencer les services de sécurité civile : le projet vise à rendre les événements plus compréhensibles, vérifiables et réutilisables après leur survenue.
 
 ## Valeur d'intérêt général
 
@@ -34,4 +34,4 @@ Un financement peut rendre un travail possible ou accélérer une action, mais n
 
 ## État du projet
 
-Le projet possède déjà une architecture modulaire, un atlas public, des composants d'analyse, des corpus et modèles publiés, ainsi qu'une documentation de provenance. Il reste cependant un MVP de recherche : les candidatures ou partenariats doivent porter sur des objectifs mesurables sans annoncer une capacité opérationnelle non démontrée.
+FireViewer dispose d’un atlas documenté, de composants de collecte, de reconstruction et de rejeu, ainsi que de corpus et modèles publics. Le projet reste au stade du prototype de recherche. Les objectifs d’un partenariat peuvent s’appuyer sur les [résultats datés](../HUGGINGFACE.md) et les [parcours à qualifier](../STATUS.md).

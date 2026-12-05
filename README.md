@@ -23,23 +23,23 @@ the pipeline.
 > an incident-command system or a certified fire-propagation predictor. In an
 > emergency, follow the competent authorities and emergency services.
 
-## Documentation actualisée le 19 septembre 2026
+## Découvrir FireViewer
 
 - [Présentation en une page](docs/public/presentations/PRESENTATION_1_PAGE.md), [pitchs](docs/public/presentations/PITCHS.md) et [partenaires/financeurs](docs/public/presentations/PRESENTATION_PARTENAIRES_FINANCEURS.md).
 - [Présentation technique](docs/public/presentations/PRESENTATION_TECHNIQUE.md) et [gouvernance/droits](docs/public/presentations/GOUVERNANCE_ET_DROITS.md).
-- [18 fiches GitHub](docs/public/repositories/README.md) : 16 dépôts cœur/institutionnels/infrastructure/transitoires et 2 auxiliaires Android.
-- [Catalogue public HF](docs/public/HUGGINGFACE.md) : 5 modèles et 4 datasets, avec statuts et limites.
+- [Dépôts et responsabilités](docs/public/REPOSITORIES.md) et [fiches des composants](docs/public/repositories/README.md).
+- [Guide des modèles, corpus et résultats](docs/public/HUGGINGFACE.md) et [présentation Hugging Face](https://huggingface.co/spaces/fireviewer/README).
 - [Vocabulaire des statuts](docs/public/STATUTS_ET_VOCABULAIRE.md) et [maintenance documentaire](docs/public/maintenance/PLAN_DE_MAINTENANCE.md).
 
 Site institutionnel : [fire-viewer.fr](https://fire-viewer.fr). La date de revue documentaire ne renouvelle aucune preuve de fonctionnement.
 
-## Migration temporelle en cours
+## Historique des révisions d’incident
 
 [Révisions d’incident : contrats, interfaces et limites de qualification](docs/public/INCIDENT_REVISIONS.md), état des sources au 23 septembre 2026.
 
 ## Public source components
 
-The [first public source release](docs/public/OPEN_SOURCE.md) opens eight components on 19 September 2026. Sites, backend, Android applications and infrastructure remain private. Source publication retains existing licences and does not establish production readiness.
+The public source entry points are [FireViewer Contracts](https://github.com/fireviewer/fireviewer-contracts) for shared schemas and [FireViewer Fire State](https://github.com/fireviewer/fireviewer-fire-state) for state calculation and calibration. The [September 2026 release note](docs/public/OPEN_SOURCE.md) records an earlier publication scope.
 
 ## Core rule
 
@@ -55,30 +55,18 @@ correct result.
 ## System overview
 
 ```mermaid
-flowchart TB
-    SOURCES["Official · public · authorised sources"] --> INGEST["Collection and normalisation"]
-    INGEST --> EVIDENCE["Versioned evidence<br/>time · provenance · rights"]
-    EVIDENCE --> VISION["Detection · OCR · transcription"]
-    EVIDENCE --> GEO["Deterministic geographic hypotheses"]
-    VISION --> GEO
-    GEO --> SUPERVISOR["Evidence assessment<br/>accept · reject · abstain"]
-    EVIDENCE --> FIRESTATE["Part.4 daily reconstruction"]
-    SUPERVISOR --> FIRESTATE
-    FIRESTATE --> REVIEW["Frozen state · human review · revisions"]
-    REVIEW --> VIEW["Versioned incident view"]
-    MAP["Versioned measured-map package"] --> VIEW
+flowchart LR
+    SOURCES["Official · public · authorised sources"] --> DATA["Data · local collection and evidence qualification"]
+    DATA -->|"Versioned incident export"| PERIMETER["Deterministic Perimeter · reconstruction and checkpoints"]
+    PERIMETER -->|"Versioned SIM package"| REPLAY["Simulation · import and replay"]
+    MAP["External Map Builder / SIM"] --> REPLAY
 ```
 
-The generic Map Builder is a separate UWD component. FireViewer consumes
-versioned geography packages while retaining incident identity, access control,
-human decisions and publication authority.
+Data, Deterministic Perimeter and Simulation exchange versioned packages and run independently of the web stack. The backend owns incident records, rights, human decisions and publication. See [architecture](docs/public/ARCHITECTURE.md) for the calculation and review boundaries.
 
 ## Current maturity
 
-FireViewer is an active research MVP. The repositories contain substantial
-implementation for evidence handling, vision, geolocation, supervision,
-orchestration, daily fire-state calculation, map integration and public
-visualisation.
+FireViewer is a research prototype. The source repositories and hosted artifacts document work on evidence collection, perimeter reconstruction, scenario replay, flame and smoke detection, distance estimation and geolocation.
 
 This does not establish unattended production readiness, field accuracy or
 scientific qualification. Sensitive machine-assisted results remain subject to
@@ -101,7 +89,7 @@ See:
 Hosted research artifacts are published through the FireViewer Hugging Face
 organisation:
 
-**https://huggingface.co/fireviewer**
+[Hugging Face organisation](https://huggingface.co/fireviewer) · [Public catalogue](https://huggingface.co/spaces/fireviewer/README/blob/main/docs/RESOURCE_INDEX.md) · [Evaluation notes](docs/public/HUGGINGFACE.md#résultats-et-protocoles)
 
 Each model, dataset and spatial artifact retains its own licence, source rights,
 revision and maturity status. Public availability does not by itself mean that

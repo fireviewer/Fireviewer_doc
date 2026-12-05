@@ -2,7 +2,7 @@
 
 This directory contains the maintained public technical description of FireViewer: purpose, component responsibilities, evidence and review rules, data policy and dated maturity.
 
-**Documentation navigation reviewed on 13 September 2026.** Reading an updated page does not establish that every implementation or provider described in it was revalidated on that date.
+**Navigation and source inventory reviewed on 5 December 2026.** Deployment records and scientific results keep their original dates.
 
 ## Start here
 
@@ -15,7 +15,8 @@ This directory contains the maintained public technical description of FireViewe
 
 ## Technical documentation
 
-- [Architecture](ARCHITECTURE.md).
+- [Architecture and autonomous Data → Perimeter → Simulation chain](ARCHITECTURE.md).
+- [Models, datasets and evaluation protocols](HUGGINGFACE.md).
 - [Migration vers les révisions temporelles](INCIDENT_REVISIONS.md).
 - [Evidence, geographic candidates and review](EVIDENCE_AND_REVIEW.md).
 - [Daily reconstruction and isolated evaluation](RECONSTRUCTION.md).

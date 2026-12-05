@@ -1,47 +1,42 @@
 # Modèles et datasets publics FireViewer
 
-**Inventaire public vérifié le 19 septembre 2026 : 5 modèles et 4 datasets.** Les corpus privés conservent leur documentation et leurs droits dans leurs dépôts à accès restreint.
+La [présentation du projet](https://huggingface.co/spaces/fireviewer/README) et le [catalogue Hugging Face](https://huggingface.co/spaces/fireviewer/README/blob/main/docs/RESOURCE_INDEX.md) orientent vers les ressources publiques. La liste du Hub comptait six dépôts de modèles et six jeux de données publics après la consolidation du 5 décembre 2026. Les dépôts restreints conservent leurs propres fiches et conditions d’accès.
 
-FireViewer reste un MVP de recherche. Publication, qualification, droits de redistribution et promotion dans un runtime sont des états distincts. Une revue documentaire ne constitue pas une nouvelle évaluation.
+## Choisir une ressource
 
-## Modèles
-
-| Modèle | Statut | Mesure et protocole |
-| --- | --- | --- |
-| [fire-smoke-dfine-m-strict-v1](https://huggingface.co/fireviewer/fire-smoke-dfine-m-strict-v1) | Candidat de recherche principal, non qualifié production | mAP50–95 indépendant 0,3924 ; F1 holdout calibré 0,6475 |
-| [rtdetr-v2-r50-fire-smoke](https://huggingface.co/fireviewer/rtdetr-v2-r50-fire-smoke) | Référence historique/conservatrice | mAP50–95 indépendant 0,3502 |
-| [fire-smoke-yolo11m-strict-v1](https://huggingface.co/fireviewer/fire-smoke-yolo11m-strict-v1) | Baseline, pas détecteur principal | mAP50–95 indépendant 0,1491 ; AP flamme 0,0193 |
-| [fire-smoke-rfdetr-medium-v110-strict-v1](https://huggingface.co/fireviewer/fire-smoke-rfdetr-medium-v110-strict-v1) | Candidat de validation ; benchmark indépendant encore manquant | mAP50–95 validation entraînement 0,468331, EMA époque 18 |
-| [dinov3-pointing-pilot-v1](https://huggingface.co/fireviewer/dinov3-pointing-pilot-v1) | Pilote public observé ; politique de publication à clarifier | PCK@10 0,55556 sur 9 points positifs de validation seulement |
-
-Les scores indépendants D-FINE, RT-DETR et YOLO utilisent 512 images de `Hajorda/flameye-wildfire-detection@test`, révision `361a3dea8b877482af9f4ed80eff77ffd39926ef`. La calibration et le holdout (129/383 images dans le protocole documenté) restent distincts. **Ne pas classer RF-DETR ou DINOv3 dans le même tableau de performances** : leurs tâches/splits/protocoles diffèrent. Les seuils calibrés ne sont pas des seuils opérationnels.
-
-DINOv3 est visible publiquement, alors que ses reçus historiques conservent une politique privée et une absence d’approbation de publication. La card doit refléter la visibilité constatée sans inventer une autorisation de redistribution ou de promotion. La décision de droits reste à établir.
-
-## Datasets
-
-| Dataset | Statut | Contenu établi |
-| --- | --- | --- |
-| [fire-smoke-detection-corpus-v1](https://huggingface.co/datasets/fireviewer/fire-smoke-detection-corpus-v1) | Corpus de référence détection strict-clean | 102 257 lignes ; train 60 981 / validation 19 209 / test 22 067 ; droits par source |
-| [firewarning-train-bundles-v1](https://huggingface.co/datasets/fireviewer/firewarning-train-bundles-v1) | Archive de reproductibilité | 15 ZIP64, maturités distinctes ; catalogue documentaire, pas un corpus homogène |
-| [simple-measured-scenes-v1](https://huggingface.co/datasets/fireviewer/simple-measured-scenes-v1) | Ressource géographique active/de référence | Packages mesurés Die/Justin, producteur UWD séparé, chemins publiés conservés |
-| [fire-and-smoke-corpus-point-and-detect](https://huggingface.co/datasets/fireviewer/fire-and-smoke-corpus-point-and-detect) | Publication incomplète | Avant ajout de la card : seulement `.gitattributes`, aucun corpus utilisable |
-
-## Révisions examinées
-
-Ces révisions précèdent la présente mise à jour documentaire. Elles figent les sources des affirmations sans faire passer la date de revue pour une nouvelle date de test.
-
-| Ressource | Révision source |
+| Besoin | Ressource de départ |
 | --- | --- |
-| `fire-smoke-dfine-m-strict-v1` | [`1d8e0d5eba6a83ea85c0b4318a3c95eca88a3e34`](https://huggingface.co/fireviewer/fire-smoke-dfine-m-strict-v1/tree/1d8e0d5eba6a83ea85c0b4318a3c95eca88a3e34) |
-| `rtdetr-v2-r50-fire-smoke` | [`51ff9b36f258dee8d54d80eebdb3c023f61bd4d5`](https://huggingface.co/fireviewer/rtdetr-v2-r50-fire-smoke/tree/51ff9b36f258dee8d54d80eebdb3c023f61bd4d5) |
-| `fire-smoke-yolo11m-strict-v1` | [`cd483986db09dbb8541087605628bcc23ba5b48f`](https://huggingface.co/fireviewer/fire-smoke-yolo11m-strict-v1/tree/cd483986db09dbb8541087605628bcc23ba5b48f) |
-| `fire-smoke-rfdetr-medium-v110-strict-v1` | [`443ea24a73004558b288eb3b7d78d7b04cdd5cd4`](https://huggingface.co/fireviewer/fire-smoke-rfdetr-medium-v110-strict-v1/tree/443ea24a73004558b288eb3b7d78d7b04cdd5cd4) |
-| `dinov3-pointing-pilot-v1` | [`ea193c71e8034c2477596d3648d727ceb9e78a03`](https://huggingface.co/fireviewer/dinov3-pointing-pilot-v1/tree/ea193c71e8034c2477596d3648d727ceb9e78a03) |
-| `fire-smoke-detection-corpus-v1` | [`f48d2bce8acb371be501993c9cabb5df563de40c`](https://huggingface.co/datasets/fireviewer/fire-smoke-detection-corpus-v1/tree/f48d2bce8acb371be501993c9cabb5df563de40c) |
-| `firewarning-train-bundles-v1` | [`cd7bc171f0ff618fae6f484ee538b2ca78cc4814`](https://huggingface.co/datasets/fireviewer/firewarning-train-bundles-v1/tree/cd7bc171f0ff618fae6f484ee538b2ca78cc4814) |
-| `simple-measured-scenes-v1` | [`67f8f698ffd011ded66b4a3caacf7e43e5fcc238`](https://huggingface.co/datasets/fireviewer/simple-measured-scenes-v1/tree/67f8f698ffd011ded66b4a3caacf7e43e5fcc238) |
-| `fire-and-smoke-corpus-point-and-detect` | [`75a9b31b12aff8e5098c0e6c50995cd465195548`](https://huggingface.co/datasets/fireviewer/fire-and-smoke-corpus-point-and-detect/tree/75a9b31b12aff8e5098c0e6c50995cd465195548) |
+| Localiser les flammes et les fumées dans l’image | [Corpus Fire & Smoke V3](https://huggingface.co/datasets/fireviewer/fireviewer_fire_smoke_flame_v3_native) et [YOLO11m A100](https://huggingface.co/fireviewer/yolo11m-flame-smoke-resume-a100) ou [YOLO26s](https://huggingface.co/fireviewer/yolo26s-flame-smoke-l4). |
+| Proposer des régions susceptibles de contenir du feu ou de la fumée | [Probable Fire V3](https://huggingface.co/datasets/fireviewer/fireviewer_probable_fire_v3_native), corpus à classe unique et population distincte. |
+| Classer le contexte visuel d’une image | [ConvNeXt-Tiny](https://huggingface.co/fireviewer/convnext-tiny-alert-categories-v2), six catégories de contexte. |
+| Consulter du terrain mesuré | [Scènes mesurées](https://huggingface.co/datasets/fireviewer/simple-measured-scenes-v1), référentiels et catalogues géographiques. |
+| Reproduire une comparaison ancienne | [Références historiques du catalogue](https://huggingface.co/spaces/fireviewer/README/blob/main/docs/RESOURCE_INDEX.md), dont la cascade V2.5 et les conversions LiteRT. |
+
+Fire & Smoke V3 compte **130 444 images et 160 159 boîtes** à la [révision de référence](https://huggingface.co/datasets/fireviewer/fireviewer_fire_smoke_flame_v3_native/tree/416a15c2d36b363a4c1e8411653f91f3ba4b5c08). Le corpus historique v1 affiche **87 568 lignes** dans sa fiche actuelle. Le relevé de **102 257** lignes correspond à une révision antérieure.
+
+## Résultats et protocoles
+
+### Détection sur le test FireAndSmoke filtré
+
+Run `7eaf602b7c5b7103` sur NVIDIA L4. Le test officiel des exports [FireSmokeDataset v1](https://universe.roboflow.com/catargiuconstantin/firesmokedataset/dataset/1) et [FireSmokeNEWdataset v1](https://universe.roboflow.com/catargiuconstantin2/firesmokenewdataset/dataset/1) passe de **2 417 à 2 087 images** après exclusion des recouvrements détectés avec V3. Les recherches d’empreintes exactes et perceptuelles ne couvrent pas tous les apprentissages historiques ou scènes similaires. Voir les [résultats numériques](evaluations/benchmark_fireandsmoke.csv) et l’[article FireAndSmoke](https://pmc.ncbi.nlm.nih.gov/articles/PMC11398105/).
+
+| Checkpoint évalué | mAP50 | mAP50–95 |
+| --- | ---: | ---: |
+| [YOLO11m A100 reprise](https://huggingface.co/fireviewer/yolo11m-flame-smoke-resume-a100/tree/c83bb2b86f002567eab34ee0e4c8fec520e6d129), meilleurs poids communs avec la [reprise augmentée archivée](https://huggingface.co/fireviewer/yolo11m-flame-smoke-resume-a100/tree/archive-augmented-a100) | 66,86 % | 33,82 % |
+| [YOLO11m historique](https://huggingface.co/fireviewer/yolo11m-fire-smoke/tree/8c17c332b285a9eac439ca7bd6a558cbabcffc46) | 65,92 % | 33,33 % |
+| [YOLO26s](https://huggingface.co/fireviewer/yolo26s-flame-smoke-l4/tree/f3e4d82fe688629d106d25472072d9fae60b647b) | 63,92 % | 32,35 % |
+| RT-DETR V2 R50 (accès restreint) | 63,59 % | 32,79 % |
+| [YOLO11l Cadryl](https://huggingface.co/fireviewer/yolo11l-flame-smoke-human-cadryl/tree/9439b97c1f4319d7174b901e38083fb66ca5984c) | 24,22 % | 8,76 % |
+
+Les latences et le rappel dépendent du protocole et du seuil de confiance. Pour RT-DETR, le rappel passe de 0,00 % au seuil fixe 0,25 à 33,59 % au seuil calibré du protocole. Les seuils de cette expérimentation servent à comparer les résultats sur ces populations.
+
+### Validation d’entraînement YOLO11m E10
+
+Le fine-tuning de dix époques à 640 pixels sur L4 utilise 125 763 entrées train et 16 023 entrées validation déclarées issues de V3 et des deux exports FireAndSmoke. Le [journal d’entraînement](evaluations/yolo11m_e10_results.csv) atteint **45,236 % de mAP50–95** à l’époque 10. La validation finale du meilleur checkpoint rapporte **73,4 % de mAP50** et **45,2 % de mAP50–95**. Le modèle E10 est à accès restreint et reste à évaluer sur un holdout indépendant de toutes ses données d’entraînement et de validation.
+
+Les [évaluations de contexte ConvNeXt](https://huggingface.co/fireviewer/convnext-tiny-alert-categories-v2#validation-results) mesurent la classification de l’image entière, avec 76,92 % de F1 macro et 87,72 % d’exactitude sur leur jeu de validation. Ces scores relèvent d’un protocole distinct.
+
+[Inventaire de septembre 2026 dans l’historique Git](https://github.com/fireviewer/Fireviewer_doc/blob/5c90298fd5ba3c43b0a4490c4988eac281999a4d/docs/public/HUGGINGFACE.md).
 
 ## Méthode et droits
 

@@ -10,7 +10,7 @@ Contrats versionnés d’évidence, géométrie, reconstruction et clients backe
 
 ## État documenté au 19 septembre 2026
 
-Actif — package `fireviewer_contracts` v0.1.2 dans le README actuel.
+Actif — package `fireviewer_contracts` v0.1.3 déclaré dans `pyproject.toml`.
 
 ## Entrées
 

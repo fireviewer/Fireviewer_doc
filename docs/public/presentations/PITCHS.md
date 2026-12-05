@@ -2,13 +2,13 @@
 
 ## 30 secondes
 
-FIRE-VIEWER est une association et un projet open source qui cherche à préserver et reconstruire de façon vérifiable la chronologie d'incendies de végétation. Il combine sources officielles, données géographiques, images, satellite et outils IA, tout en gardant la provenance, l'incertitude et la validation humaine. L'objectif est la compréhension, la mémoire et la recherche — pas l'alerte en temps réel ni la prédiction de propagation.
+FIRE-VIEWER est une association qui développe un prototype de recherche pour préserver et reconstruire de façon vérifiable la chronologie d'incendies de végétation. Il combine sources officielles, données géographiques, images, satellite et outils IA, tout en gardant la provenance, l'incertitude et la validation humaine. La recherche vise à mieux comprendre les incendies et à documenter la mémoire des territoires. Les alertes officielles relèvent des autorités compétentes.
 
 ## 2 minutes
 
 Un incendie laisse derrière lui une grande quantité d'informations dispersées : communiqués, cartes, images, vidéos, observations satellitaires et témoignages. FIRE-VIEWER essaie de transformer cet ensemble en un dossier temporel et spatial vérifiable.
 
-Le projet collecte et normalise les sources, utilise de la vision pour extraire des observations, propose des hypothèses de géolocalisation, recoupe les informations puis conserve les résultats et leurs corrections dans un backend versionné. L'atlas permet ensuite d'explorer les incidents en 2D et 3D. Les modèles, corpus et ressources géographiques sont documentés séparément, avec leurs licences et leurs limites.
+Une chaîne locale collecte et qualifie les sources, reconstruit des périmètres et prépare le rejeu de scénarios. Les modèles étudient les flammes, les fumées et le contexte d’une image. L’atlas et ses dossiers d’incendie présentent des résultats dont on peut retracer les sources et les révisions. Les modèles, corpus et cartes conservent leurs licences et leurs limites d’usage.
 
 La règle centrale est simple : une observation, une reconstruction, une simulation et une prédiction ne sont pas la même chose. FireViewer ne prédit pas la propagation future et ne remplace pas les autorités. Les sorties IA sensibles sont des propositions qui doivent être validées.
 

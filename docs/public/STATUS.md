@@ -1,14 +1,14 @@
 # Implementation status and acceptance boundaries
 
-**Disponibilité au 24 septembre 2026, 01:49 UTC :** les services de calcul
+**Dernier état d’hébergement consigné (24 septembre 2026, 01:49 UTC).** Les services de calcul
 Azure, l'API et la base ont été arrêtés sur demande du mainteneur. Les fonctions
 qui dépendent de l'API sont suspendues. Les sauvegardes ont été vérifiées ; les
 catalogues des onze territoires de l'Atlas et des six scènes HF restent
 accessibles sur leurs stockages externes. Le frontend et ses interfaces sont
-conservés. Le remplacement de l'API n'est pas encore déployé ; les réceptions
-ci-dessous précèdent cet arrêt et ne prouvent pas la disponibilité actuelle.
+conservés. Le remplacement de l'API n'est pas encore déployé ; la recette de déploiement décrite plus bas
+précède cet arrêt et ne prouve pas la disponibilité actuelle.
 
-**Documentation and repository inventory review: 19 September 2026.** This review incorporates the supplied documentation pack and checks GitHub/Hugging Face metadata and cards. It does not report a new application test run, live deployment check, model evaluation or native Unreal acceptance.
+**Source and catalogue review: 5 December 2026.** The current repository inventory, package versions and hosted cards were checked. Deployment availability and technical acceptance retain their separate dated evidence.
 
 FireViewer remains an active research MVP. Code present, a package built, an integration configured, a real path accepted end to end and a scientifically qualified result are different levels of evidence. Repository separation does not close unfinished functional work.
 
@@ -23,28 +23,17 @@ FireViewer remains an active research MVP. Code present, a package built, an int
 
 The historical snapshot is preserved as its original Git blob. Its headings containing “current” refer to its stated assessment dates, not to this documentation review. No provider, model or dataset is declared currently available merely because it appears in that snapshot.
 
-## Organisation now documented
+## December source and research status
 
-The active inventory contains **18 FireViewer repositories (16 core/institutional/infrastructure/transitional and 2 Android auxiliaries), plus the separate generic UWD Map Builder dependency**. [Organisation](ORGANISATION.md) is the canonical routing reference; the [repository guide](REPOSITORIES.md) explains publication and stewardship.
+| Area | Documented state |
+| --- | --- |
+| Local research chain | Data collects and qualifies evidence, Deterministic Perimeter produces dated checkpoints and a SIM package, and Simulation checks import and controls replay through the external Map Builder / SIM engine. Web integration and end-to-end qualification remain open. |
+| Web application | The backend owns incident identity, rights, revisions, review and publication. The frontend provides views and contribution interfaces. Current deployment availability is unverified. |
+| Shared libraries | Contracts and Fire State declare version 0.1.3. See [repository inventory and versions](REPOSITORIES.md). |
+| Vision | The [current HF catalogue](HUGGINGFACE.md) identifies standalone detectors, visual-context classification and the V3 corpora. The v2.5 cascade remains a historical reference. |
+| Evaluation | The external filtered detector benchmark and the YOLO11m E10 training validation use different populations. Their [protocols and results](HUGGINGFACE.md#résultats-et-protocoles) are documented separately. |
 
-| Boundary | Documented allocation | What this does not prove |
-| --- | --- | --- |
-| Generic geography production | UWD `map-builder`: measured-map production, CLI/API/UI and generic cartographic Unreal tools. | Native Unreal acceptance, every map size or browser, or current provider availability. |
-| Incident authority | FV backend: incident identity, evidence persistence, accounts, rights, review decisions, audit and publication. | A complete unattended incident-processing service. |
-| Public interfaces | FV frontend for viewer/administration; a separate repository for the association website. | Acceptance of every contribution, correction and publication journey. |
-| Evidence and calculation | Dedicated FV contracts, ingestion, vision, geolocation, supervision, orchestration, fire-state and model-lab components. | Model quality, real-data geographic precision or calibration merely from package separation. |
-| Compatibility | `fireviewer-ai-worker` retains old imports and commands; new algorithms belong in the canonical components. | Permission to duplicate implementations or remove compatibility identifiers without a migration. |
-| Infrastructure and history | Infrastructure and receipts remain private; spatial, SDG and the former model-registry repositories are retired, not active development locations. | Completion of all historical recovery, local cleanup or legal attribution work. |
-
-## Models and datasets documented on 19 September
-
-The [public HF catalogue](HUGGINGFACE.md) separates the independent detector benchmark from RF-DETR training-validation metrics and DINOv3 pilot metrics. Public model weights do not establish runtime promotion or redistribution permission. DINOv3’s older private/public-release statements remain a rights-review issue; observed public visibility is not an approval decision.
-
-The detection corpus has 102,257 published records according to its retained audit. The new `fire-and-smoke-corpus-point-and-detect` repository contained only `.gitattributes` at the inventory revision: no usable corpus or 250,000-image delivery is established. Historical training bundles are file archives with separate per-bundle readiness. Measured maps remain separate from fire observations.
-
-## Public source release
-
-Eight domain components are now public, alongside the organisation profile and canonical documentation. See the [release scope](OPEN_SOURCE.md) for the explicit list and exclusions. This visibility change retains existing licences and acceptance boundaries; it is not a new deployment or qualification.
+The [September public-source release](OPEN_SOURCE.md) records its original scope. See the [December access inventory](ORGANISATION.md) for the repositories currently listed by GitHub.
 
 ## Publication and evidence rules
 
@@ -64,7 +53,7 @@ The current organisation explicitly keeps these areas separate from repository c
 | --- | --- |
 | Agentic perimeters, activity and positioned photographs | A traceable real journey through the relevant components, attached to an incident, with separate layers and human decisions for AI results. |
 | Corpus, models and providers | Identified revisions, reproducible evaluations and the relevant data/model/provider acceptance. CPU checks do not establish GPU or real-provider qualification. |
-| Native Unreal execution and rendering (simulation on hold, outside current MVP work) | Native compilation, loading and visual acceptance for the intended target. Python tests and source-only plugins are insufficient. |
+| Local scenario replay and reconstruction | Reproducible checks of the input package, map, output timeline and scenario. Physical validity and field agreement require independent evidence. |
 | Full contribution and publication journeys | End-to-end evidence for the actual route and configuration, rather than inference from individual repositories or images. |
 
 ### Dated Part.4 assessment

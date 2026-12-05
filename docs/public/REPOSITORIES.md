@@ -9,35 +9,24 @@
 
 A repository, image or model being present does not prove that a complete real-data path is enabled, accepted or scientifically qualified. Use [ORGANISATION.md](ORGANISATION.md) for canonical commit routing and [STATUS.md](STATUS.md) for dated acceptance boundaries.
 
-## Active component map
+## Current repository inventory
 
-The GitHub inventory verified on 19 September 2026 contains **18 FireViewer repositories**: the 16 core, institutional, infrastructure and transitional repositories below, plus two auxiliary Android repositories. The UWD Map Builder is a separate external dependency. Retired repositories are not active components. See the [individual repository descriptions](repositories/README.md).
+The FireViewer organisation lists ten repositories as of 5 December 2026. Four are public and six have restricted access. The versions below are declared by the source packages. See [status and acceptance](STATUS.md) for deployment evidence.
 
-| Repository | Responsibility | Stewardship / visibility |
+| Repository | Responsibility | Access / source version |
 | --- | --- | --- |
-| `fireviewer/.github` | Organisation profile and shared contribution/security policies | FIRE-VIEWER · public |
-| `fireviewer/Fireviewer_doc` | Canonical public architecture, status and governance documentation | FIRE-VIEWER · public |
-| `fireviewer/fireviewer-backend` | Incidents, accounts, permissions, durable evidence, audit, review and publication | FIRE-VIEWER · private |
-| `fireviewer/fireviewer-frontend` | Contribution, administration, catalogue, chronology and public exploration | FIRE-VIEWER · private |
-| `fireviewer/fireviewer-association-site` | Institutional website of the association | FIRE-VIEWER · private |
-| `fireviewer/fireviewer-contracts` | Shared evidence, geometry and result contracts | FIRE-VIEWER · public |
-| `fireviewer/fireviewer-evidence-ingestion` | Source, media, transcription and satellite acquisition/normalisation | FIRE-VIEWER · public |
-| `fireviewer/fireviewer-vision-runtime` | Detection, keyframes, segmentation, OCR and visual observations | FIRE-VIEWER · public |
-| `fireviewer/fireviewer-geolocation` | Deterministic geographic hypotheses, retrieval and registration | FIRE-VIEWER · public |
-| `fireviewer/fireviewer-evidence-supervisor` | Evidence assessment, contradictions and `accept`, `reject`, `abstain` | FIRE-VIEWER · public |
-| `fireviewer/fireviewer-orchestrator` | Dispatch, retries, receipts and idempotency | FIRE-VIEWER · public |
-| `fireviewer/fireviewer-fire-state` | Part.4 calculation, profiles, calibration and evaluation | FIRE-VIEWER · public |
-| `fireviewer/fireviewer-model-lab` | Corpus preparation, training recipes, benchmarks and model registry | FIRE-VIEWER · public |
-| `fireviewer/fireviewer-unreal` | Fire-specific visualisation and scenarios; simulation on hold outside current MVP work | FIRE-VIEWER · private |
-| `fireviewer/fireviewer-docker` | Version locks, service composition, reconstruction procedures and private operational receipts | FIRE-VIEWER · private |
-| `fireviewer/fireviewer-ai-worker` | Compatibility imports and commands for existing consumers; no new canonical algorithms | FIRE-VIEWER · private, transitional |
-| `fireviewer/FIRE-VIEWER-gestion-android` | Android association management; outside the incident pipeline | FIRE-VIEWER · private, auxiliary |
-| `fireviewer/pointing-atelier` | Manual Android annotation and HF corpus workflows; automatic preparation paused | FIRE-VIEWER · private, auxiliary |
-| `unicornwhodev/map-builder` | Generic measured-map producer, CLI/API/UI and cartographic tooling | UWD · private |
+| [`.github`](https://github.com/fireviewer/.github) | Organisation profile and contribution policies | Public |
+| [`Fireviewer_doc`](https://github.com/fireviewer/Fireviewer_doc) | Project documentation, governance and research results | Public |
+| [`fireviewer-contracts`](https://github.com/fireviewer/fireviewer-contracts) | Shared schemas, fixtures and Python/TypeScript contracts | Public · 0.1.3 |
+| [`fireviewer-fire-state`](https://github.com/fireviewer/fireviewer-fire-state) | State calculation, fusion, calibration and evaluation | Public · 0.1.3 |
+| `fireviewer-data` | Local evidence collection, qualification and incident exports | Restricted · 0.2.73 |
+| `fireviewer-deterministic-perimeter` | Local perimeter reconstruction, checkpoints and SIM packages | Restricted · 0.1.0 |
+| `fireviewer-simulation` | Import validation and replay via an external Map Builder / SIM instance | Restricted · 0.1.0 |
+| `fireviewer-backend` | Incident records, accounts, permissions, review, audit and publication | Restricted · 0.1.6 |
+| `fireviewer-frontend` | Atlas, contribution, administration and review | Restricted · 1.0.4 |
+| `fireviewer-association-site` | Institutional website | Restricted |
 
-Repository visibility is an access decision, not a maturity level. A publicly accessible website does not make its source repository public.
-
-The [first public source release](OPEN_SOURCE.md) opens eight domain components on 19 September 2026. The profile and canonical documentation remain public; sites, backend, Android applications and operational infrastructure stay private.
+The [first public source release](OPEN_SOURCE.md) records the September 2026 scope. The [repository notes](repositories/README.md) identify current and historical references.
 
 ## Responsibility boundary
 
@@ -47,7 +36,7 @@ FireViewer attaches requests to existing incidents, controls access and dispatch
 
 Terrain packages can be published automatically after technical acceptance. Sensitive AI/LLM results retain human validation. These distinct publication paths must not be collapsed into either “everything is automatic” or “every terrain package requires an AI review”.
 
-The FireViewer Docker repository references approved UWD releases. It does not copy or reassign the generic builder source.
+For local replay, FireViewer Simulation uses the separately managed Map Builder / SIM engine and the map package referenced by the Perimeter export.
 
 ## Historical repositories — not active components
 
@@ -61,11 +50,11 @@ The following repositories were removed from GitHub on 9 September 2026. One ver
 
 Archives serve provenance, compatibility and recovery. They must not receive new product logic. Their documented restoration checks are not a claim that they were restored again during this documentation review.
 
-The compatibility `fireviewer-ai-worker` repository remains active for bounded forwarding imports and commands while consumers migrate. New business logic belongs in the dedicated component. Retiring a repository or changing a README is not permission to remove still-used imports or published artifact paths.
+The [historical notes](repositories/README.md#fiches-de-septembre-2026) retain the earlier worker, orchestration, vision and infrastructure references. Their absence from the December GitHub inventory leaves local archives and consumer dependencies to be assessed separately.
 
 ## Hosted artifacts
 
-The [public Hugging Face catalogue](HUGGINGFACE.md) records five models and four public datasets, their immutable source revisions, protocol boundaries and resource status. Private research resources keep their documentation inside their restricted repositories.
+The [Hugging Face guide](HUGGINGFACE.md) points to the public catalogue and records the relevant evaluation populations and revisions. Restricted artifacts retain their own access and source terms.
 
 
 Real measured-map packages, model weights and datasets remain outside Git in designated artifact repositories. Their paths and revisions can be compatibility-sensitive and must not be reorganised without a migration.

@@ -2,43 +2,15 @@
 
 ## Architecture de référence
 
-```text
-sources officielles / publiques / autorisées
-        ↓
-collecte et normalisation
-        ↓
-preuves versionnées : temps + provenance + droits
-        ├──────────────→ vision : détection / pointing / OCR / keyframes
-        └──────────────→ géolocalisation : hypothèses + incertitude
-                               ↓
-                    recoupement / supervision
-                    accept | reject | abstain
-                               ↓
-                  Fire State / Part.4 daté
-                               ↓
-                     revue et révisions
-                               ↓
-                 backend : autorité durable
-                               ↓
-                  atlas public 2D / 3D
-```
+**Data** (collecte, qualification) → **Deterministic Perimeter** (reconstruction, checkpoints) → **Simulation** (contrôle d’import, rejeu).
 
-Le Map Builder générique UWD produit séparément des packages géographiques versionnés consommés par FireViewer. Il ne possède ni les incidents, ni les preuves, ni les utilisateurs, ni la publication FireViewer.
+Les programmes échangent un export d’incident et un paquet SIM versionnés. Ils s’exécutent indépendamment de l’API du viewer et d’une base de données partagée. Perimeter associe à l’export les couches environnementales et les séries météo. Simulation contrôle l’import et pilote le rejeu dans une instance compatible de Map Builder / SIM, le moteur générique maintenu par UWD.
 
 ## Responsabilités techniques
 
-- **Backend** : source de vérité pour incidents, preuves durables, droits, jobs, révisions, décisions humaines, audit et publication.
-- **Frontend** : catalogue, contribution, revue, chronologie et exploration 2D/3D.
-- **Contracts** : schémas partagés et contrats d'échange.
-- **Ingestion** : acquisition/normalisation des sources et observations.
-- **Vision runtime** : observations dans l'espace image.
-- **Geolocation** : hypothèses géographiques et recalage, avec incertitude explicite.
-- **Evidence supervisor** : contradictions, support, rejet et abstention.
-- **Orchestrator** : exécution, retries, receipts et idempotence ; pas une seconde base métier.
-- **Fire State** : calcul déterministe Part.4 et produits probabilistes/provenance.
-- **Model Lab** : corpus, entraînements, benchmark et registre de modèles.
-- **Docker** : verrous de versions, composition et preuves opérationnelles privées.
-- **AI Worker** : couche de compatibilité transitoire, pas emplacement de nouveaux algorithmes.
+- **Contracts** définit les schémas et interfaces d’échange. **Fire State** fournit les calculs de fusion, de calibration et d’état.
+- **Backend** détient l’identité des incidents, les preuves, les droits, les révisions et les décisions de publication. **Frontend** fournit l’atlas et les interfaces de contribution et de revue.
+- Les travaux de **vision et de localisation** distinguent détection dans l’image, classification du contexte, estimation de distance et hypothèse géographique. Voir les [corpus, modèles et protocoles](../HUGGINGFACE.md).
 
 ## Invariants
 

@@ -21,59 +21,32 @@ published representation
 
 FireViewer does not predict future wildfire propagation.
 
-## Component flow
+## Autonomous research chain
 
 ```mermaid
-flowchart TB
-    SOURCES["Official · public · authorised sources"] --> INGEST["Evidence ingestion"]
-    INGEST --> EVIDENCE["Versioned evidence<br/>time · provenance · rights"]
-
-    EVIDENCE --> VISION["Vision runtime<br/>detection · keyframes · OCR · transcription"]
-    EVIDENCE --> GEO["Geolocation<br/>deterministic hypotheses · uncertainty"]
-    VISION --> GEO
-
-    GEO --> BUNDLE["Bounded evidence bundle"]
-    EVIDENCE --> BUNDLE
-    BUNDLE --> SUPERVISOR["Evidence supervisor<br/>accept · reject · abstain"]
-
-    EVIDENCE --> FIRESTATE["Fire State<br/>daily affected · active · observable · uncertainty"]
-    SUPERVISOR --> FIRESTATE
-
-    ORCH["Orchestrator<br/>dispatch · retry · idempotency"] --> INGEST
-    ORCH --> VISION
-    ORCH --> GEO
-    ORCH --> SUPERVISOR
-    ORCH --> FIRESTATE
-
-    FIRESTATE --> BACKEND["Backend authority<br/>incidents · revisions · audit · review · publication"]
-    EVIDENCE --> BACKEND
-    SUPERVISOR --> BACKEND
-
-    MAP["Versioned measured-map package<br/>produced by the UWD Map Builder"] --> BACKEND
-    BACKEND --> FRONTEND["Frontend<br/>catalogue · review · 2D/3D exploration"]
+flowchart LR
+    DATA["Data · collect and qualify evidence"] -->|"Versioned incident export"| PERIM["Deterministic Perimeter · reconstruct and checkpoint"]
+    ENV["Environmental layers and weather"] --> PERIM
+    PERIM -->|"Verified SIM package"| REPLAY["Simulation · import and replay"]
+    UWD["External Map Builder / SIM · map and solver"] --> REPLAY
 ```
 
-The orchestrator coordinates execution but does not become a second source of
-business truth. Durable incident identity, permissions, revisions, human
-decisions and publication remain in the backend.
+Each step has a local entry point and exchanges versioned files. The chain can run without the FireViewer web API or a shared database. The Simulation command checks and replays a compatible package through an existing Map Builder / SIM instance. The simulator and generic cartography belong to that external component.
 
-## Repository responsibilities
+## Web application and shared libraries
+
+The backend owns incident identity, durable evidence, permissions, human review, revisions and publication. The frontend consumes published artifacts and APIs for atlas, contribution and review. A connection between research results and the web publication process needs its own integration evidence.
 
 | Component | Responsibility |
 | --- | --- |
-| `fireviewer-contracts` | Shared evidence, geometry and result contracts. |
-| `fireviewer-evidence-ingestion` | Bounded source, media, transcription and satellite acquisition/normalisation. |
-| `fireviewer-vision-runtime` | Image/video observations such as boxes, masks, keyframes and text extraction. |
-| `fireviewer-geolocation` | Deterministic geographic candidates with explicit uncertainty and missing inputs. |
-| `fireviewer-evidence-supervisor` | Structured support, contradiction and `accept`, `reject` or `abstain` assessments. |
-| `fireviewer-orchestrator` | Execution order, retries, receipts and idempotency. |
-| `fireviewer-fire-state` | Deterministic Part.4 state calculation and evaluation logic. |
-| `fireviewer-model-lab` | Corpus preparation, training recipes, benchmarks and the model registry. |
-| `fireviewer-backend` | Durable incident authority, permissions, review, audit and publication. |
-| `fireviewer-frontend` | Contribution, review and public incident exploration. |
-| `fireviewer-unreal` | Fire-specific visualisation and scenario integration. |
-| `fireviewer-docker` | Version-locked FireViewer composition and deployment profiles. |
-| `unicornwhodev/map-builder` | Generic measured-map production supplied as a separate UWD component. |
+| `fireviewer-data` | Retrieval, normalisation, evidence qualification and versioned incident export. |
+| `fireviewer-deterministic-perimeter` | Reconstructs from a Data export, environmental layers and weather. Produces dated checkpoints and a SIM package. |
+| `fireviewer-simulation` | Validates import, controls replay and checks the resulting timeline and artifacts. |
+| `fireviewer-contracts` | Versioned schemas and shared data contracts. |
+| `fireviewer-fire-state` | State calculation, fusion, calibration and evaluation. |
+| `fireviewer-backend` | Incident records, permissions, audit and publication. |
+| `fireviewer-frontend` | Contribution, review and public 2D/3D exploration. |
+| `unicornwhodev/map-builder` | External geographic package producer and SIM engine. |
 
 ## Evidence acquisition
 
@@ -98,15 +71,13 @@ truth. Geolocation is a separate stage that can combine camera position and
 accuracy, orientation, field of view, relief, roads, buildings, vegetation,
 map references, orthophotography, Panoramax and previous reviewed states.
 
-A result must retain its uncertainty and the inputs used. Missing essential
+The current model catalogue focuses on standalone detectors and image-context classification. The v2.5 multi-model cascade is a historical experiment. A result must retain its uncertainty and the inputs used. Missing essential
 camera or terrain information can lead to a larger candidate region, low
 confidence or abstention.
 
 ## Supervision and human validation
 
-The evidence supervisor evaluates a supplied candidate and returns structured
-support, contradictions, missing evidence and a verdict. It may not silently
-replace the original candidate geometry.
+Evidence qualification records support, contradictions, missing evidence and an acceptance, rejection or abstention. The original source and any proposed geometry remain traceable.
 
 Sensitive machine-assisted results remain subject to human review. Publication
 is a backend decision, not a model tool call.

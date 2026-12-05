@@ -1,8 +1,8 @@
 # Ouverture progressive du code source FireViewer
 
-**Premier lot : 19 septembre 2026 — huit composants.**
+**Historique du premier lot d’ouverture, le 19 septembre 2026.** Pour la liste et les accès actuels, consulter le [guide des dépôts](REPOSITORIES.md).
 
-Le mainteneur a autorisé l’ouverture publique des huit dépôts ci-dessous. Le profil GitHub et `Fireviewer_doc` étaient déjà publics. L’organisation compte donc dix dépôts publics et huit dépôts privés après ce premier lot.
+Le mainteneur a autorisé l’ouverture publique des huit dépôts ci-dessous. Le profil GitHub et `Fireviewer_doc` étaient déjà publics. À l’issue de ce premier lot, l’organisation comptait dix dépôts publics et huit dépôts privés.
 
 | Dépôt public | Responsabilité |
 | --- | --- |

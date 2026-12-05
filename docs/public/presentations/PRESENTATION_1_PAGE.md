@@ -2,22 +2,15 @@
 
 ## Mission
 
-FIRE-VIEWER est une association française loi 1901 qui porte un projet open source de **documentation, analyse, géolocalisation et visualisation des incendies de végétation**. Le projet cherche à conserver la chronologie, les sources et le contexte spatial d'un incendie afin qu'un événement puisse être revu, contrôlé et étudié après coup au lieu d'être réduit à une seule carte finale.
+FIRE-VIEWER est une association française loi 1901 qui développe un prototype de recherche pour **documenter, cartographier et étudier les incendies de végétation**. Le projet cherche à conserver la chronologie, les sources et le contexte spatial d'un incendie afin qu'un événement puisse être revu, contrôlé et étudié après coup au lieu d'être réduit à une seule carte finale.
 
 ## Ce que fait FireViewer
 
 FireViewer assemble plusieurs familles de données : sources officielles et publiques, images et vidéos autorisées, observations satellitaires, données géographiques et contributions. Ces éléments sont normalisés, analysés, recoupés et conservés avec leur provenance, leur date, leur niveau d'incertitude et leurs révisions.
 
-Le projet comprend notamment :
+Les travaux s’organisent autour d’une chaîne de collecte et de qualification des preuves, de reconstruction de périmètres et de rejeu de scénarios. Des fichiers versionnés relient ces étapes. Le moteur générique Map Builder / SIM fournit la carte et le calcul de simulation.
 
-- un atlas public 2D/3D et des dossiers d'incendies ;
-- une chaîne de collecte et de normalisation des preuves ;
-- des briques de vision pour détecter, pointer ou segmenter des phénomènes visibles ;
-- un système de géolocalisation fondé sur plusieurs indices et sources ;
-- des calculs de reconstruction journalière versionnés ;
-- des modèles et corpus de recherche publiés sur Hugging Face ;
-- des packages géographiques reproductibles ;
-- des outils de validation et de revue humaine.
+Les publications couvrent aussi la détection des flammes et fumées, la classification du contexte visuel, les corpus annotés et les scènes mesurées. Le corpus Fire & Smoke V3 de référence contient **130 444 images** et **160 159 boîtes**. Les études de distance et de géolocalisation cherchent à relier des indices visuels à des informations de caméra et de terrain.
 
 ## Principe méthodologique
 
@@ -37,7 +30,4 @@ FireViewer est un **MVP de recherche actif**. Une base technique importante exis
 
 ## Ressources publiques
 
-- Site institutionnel : `https://fire-viewer.fr`
-- GitHub : `https://github.com/fireviewer`
-- Hugging Face : `https://huggingface.co/fireviewer`
-- Contact général : `contact@fire-viewer.fr`
+[Association](https://fire-viewer.fr) · [Architecture](PRESENTATION_TECHNIQUE.md) · [Corpus, modèles et résultats](../HUGGINGFACE.md) · [Présentation Hugging Face](https://huggingface.co/spaces/fireviewer/README) · [Contact](mailto:contact@fire-viewer.fr)
