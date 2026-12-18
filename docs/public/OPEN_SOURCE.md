@@ -4,16 +4,18 @@
 
 Le mainteneur a autorisé l’ouverture publique des huit dépôts ci-dessous. Le profil GitHub et `Fireviewer_doc` étaient déjà publics. À l’issue de ce premier lot, l’organisation comptait dix dépôts publics et huit dépôts privés.
 
-| Dépôt public | Responsabilité |
+Les dépôts qui n’ont plus de lien public actif sont cités sous leur nom historique.
+
+| Dépôt du lot de septembre | Responsabilité à cette date |
 | --- | --- |
 | [fireviewer-contracts](https://github.com/fireviewer/fireviewer-contracts) | Contrats, schémas et géométrie partagés |
-| [fireviewer-evidence-ingestion](https://github.com/fireviewer/fireviewer-evidence-ingestion) | Collecte et normalisation des sources autorisées |
-| [fireviewer-vision-runtime](https://github.com/fireviewer/fireviewer-vision-runtime) | Inférence spécialisée et observations en espace image |
-| [fireviewer-geolocation](https://github.com/fireviewer/fireviewer-geolocation) | Hypothèses géographiques et recalage |
-| [fireviewer-evidence-supervisor](https://github.com/fireviewer/fireviewer-evidence-supervisor) | Recoupement, contradictions et abstention |
-| [fireviewer-orchestrator](https://github.com/fireviewer/fireviewer-orchestrator) | Exécution, reprises et idempotence |
+| `fireviewer-evidence-ingestion` | Collecte et normalisation des sources autorisées |
+| `fireviewer-vision-runtime` | Inférence spécialisée et observations en espace image |
+| `fireviewer-geolocation` | Hypothèses géographiques et recalage |
+| `fireviewer-evidence-supervisor` | Recoupement, contradictions et abstention |
+| `fireviewer-orchestrator` | Exécution, reprises et idempotence |
 | [fireviewer-fire-state](https://github.com/fireviewer/fireviewer-fire-state) | Calculs Fire State / Part.4 |
-| [fireviewer-model-lab](https://github.com/fireviewer/fireviewer-model-lab) | Recettes, préparation de corpus, benchmarks et registre |
+| `fireviewer-model-lab` | Recettes, préparation de corpus, benchmarks et registre |
 
 ## Périmètre conservé privé
 

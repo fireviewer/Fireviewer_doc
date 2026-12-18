@@ -22,13 +22,13 @@ This directory contains the maintained public technical description of FireViewe
 - [Daily reconstruction and isolated evaluation](RECONSTRUCTION.md).
 - [Data governance and privacy](DATA_GOVERNANCE.md).
 - [Generic Map Builder boundary](MAP_BUILDER.md).
-- [Web atlas: dated visual progress and published coverage](WEB_MAPS.md).
+- [Web atlas: September 2026 verification archive](WEB_MAPS.md).
 - [Resource status](RESOURCES.md), with the dates and maturity limits stated there.
 - [Repository hygiene](REPOSITORY_HYGIENE.md).
 
 ## Governance, contribution and publication
 
-- [Funding and collaboration](../FUNDING_BRIEF.md).
+- [Présentation partenaires et financeurs](presentations/PRESENTATION_PARTENAIRES_FINANCEURS.md).
 - [Licensing and citation](../LICENSING.md).
 - [Public documentation policy](../REPOSITORY_DOCUMENTATION_POLICY.md).
 - [Contributing](https://github.com/fireviewer/.github/blob/main/CONTRIBUTING.md).

@@ -1,8 +1,8 @@
 # fireviewer/fireviewer-vision-runtime
 
-**Visibilité :** public
+**Visibilité documentée en septembre 2026 :** public
 **Catégorie :** Cœur
-**URL :** https://github.com/fireviewer/fireviewer-vision-runtime
+**Accès actuel :** pas de lien public actif. Voir l’[inventaire actuel](../REPOSITORIES.md#current-repository-inventory).
 
 ## Rôle
 
@@ -38,6 +38,6 @@ Toute évolution qui change la responsabilité, un contrat public, un format de 
 
 ## Références et portée
 
-[Source du composant](https://github.com/fireviewer/fireviewer-vision-runtime) · [Organisation](../ORGANISATION.md) · [Statuts](../STATUTS_ET_VOCABULAIRE.md) · [Limites de réception](../STATUS.md).
+[Organisation](../ORGANISATION.md) · [Statuts](../STATUTS_ET_VOCABULAIRE.md) · [Limites de réception](../STATUS.md).
 
 Synthèse du pack documentaire du 19 septembre 2026, confrontée au README et à la visibilité du dépôt à cette date. Les commandes ci-dessus sont des procédures de reprise, pas des tests réexécutés lors de cette revue. Les versions mentionnées restent celles des sources consultées.
