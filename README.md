@@ -2,7 +2,7 @@
 
 Voir [ORGANISATION.md](ORGANISATION.md) pour les responsabilités, le dépôt de commit et la reprise du travail.
 
-**Evidence-centred infrastructure for documenting, reviewing, mapping and studying wildfire events.**
+**Research tools for mapping, reconstructing and simulating wildfires.** The long-term goal is to support hands-on educational workshops and a public archive where people can explore the documented evolution of past fires. The tools remain in research and development.
 
 FireViewer is a maintainer-led research and engineering project. Its application
 and domain components are maintained in dedicated `fireviewer` repositories.
