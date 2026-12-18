@@ -2,7 +2,7 @@
 
 ## 30 secondes
 
-FIRE-VIEWER est une association qui développe un prototype de recherche pour préserver et reconstruire de façon vérifiable la chronologie d'incendies de végétation. Il combine sources officielles, données géographiques, images, satellite et outils IA, tout en gardant la provenance, l'incertitude et la validation humaine. La recherche vise à mieux comprendre les incendies et à documenter la mémoire des territoires. Les alertes officielles relèvent des autorités compétentes.
+FireViewer développe des outils de simulation, de cartographie et de reconstitution des incendies de végétation. L’objectif est de proposer des ateliers où le public peut apprendre à lire les traces d’un feu, et un atlas public pour consulter l’évolution documentée des incendies passés. Ces outils sont en recherche et développement. Pour un atelier, on peut par exemple demander à chacun de distinguer ce qu’une carte de feu montre et ce qu’elle laisse inconnu.
 
 ## 2 minutes
 
@@ -17,7 +17,7 @@ La règle centrale est simple : une observation, une reconstruction, une simulat
 1. **Problème** : les informations sur un incendie sont dispersées, temporelles et hétérogènes.
 2. **But** : conserver assez de contexte pour revoir, contrôler et étudier l'événement après coup.
 3. **Méthode** : provenance + temps + droits → analyse → géolocalisation → recoupement → calcul → revue → publication.
-4. **Produit** : atlas 2D/3D, dossiers d'incident, ressources reproductibles, modèles/datasets.
+4. **Usages visés** : atlas des feux passés, ateliers de lecture des cartes et ressources de recherche reproductibles.
 5. **Sécurité méthodologique** : incertitude, abstention, versionnage, validation humaine, séparation réel/synthétique.
 6. **État** : MVP de recherche substantiel mais non qualifié de bout en bout comme service autonome.
 7. **Partenariats recherchés** : données, expertise, validation, calcul, stockage, financement et terrains d'essai.
