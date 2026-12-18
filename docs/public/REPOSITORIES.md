@@ -11,7 +11,7 @@ A repository, image or model being present does not prove that a complete real-d
 
 ## Current repository inventory
 
-The FireViewer organisation lists ten repositories as of 5 December 2026. Four are public and six have restricted access. The versions below are declared by the source packages. See [status and acceptance](STATUS.md) for deployment evidence.
+The FireViewer organisation lists eleven repositories as of 18 December 2026. Four are public and seven have restricted access. The versions below are declared by the source packages. See [status and acceptance](STATUS.md) for deployment evidence.
 
 | Repository | Responsibility | Access / source version |
 | --- | --- | --- |
@@ -25,6 +25,7 @@ The FireViewer organisation lists ten repositories as of 5 December 2026. Four a
 | `fireviewer-backend` | Incident records, accounts, permissions, review, audit and publication | Restricted · 0.1.6 |
 | `fireviewer-frontend` | Atlas, contribution, administration and review | Restricted · 1.0.4 |
 | `fireviewer-association-site` | Institutional website | Restricted |
+| `fireviewer-education-game` | Educational game for fictional crises, separate from scientific replay | Restricted · design and development |
 
 The [first public source release](OPEN_SOURCE.md) records the September 2026 scope. The [repository notes](repositories/README.md) identify current and historical references.
 
