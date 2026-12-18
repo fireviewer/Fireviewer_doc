@@ -2,7 +2,7 @@
 
 ## Objet
 
-FIRE-VIEWER développe et documente des ressources de **culture du risque, mémoire territoriale, documentation et recherche** autour des incendies de végétation. L'objectif n'est pas de concurrencer les services de sécurité civile : le projet vise à rendre les événements plus compréhensibles, vérifiables et réutilisables après leur survenue.
+FIRE-VIEWER travaille à rendre l’histoire d’un incendie lisible : comment la zone documentée évolue, d’où viennent les contours et ce qui reste inconnu entre deux observations. L’association développe des outils de simulation, de cartographie et de reconstitution pour deux usages à terme : des ateliers pédagogiques participatifs et un atlas public des incendies passés. Le projet est encore en R&D ; il ne fournit pas de service d’alerte.
 
 ## Valeur d'intérêt général
 
@@ -18,6 +18,10 @@ Le projet peut soutenir :
 ## Garanties de méthode
 
 FIRE-VIEWER distingue explicitement sources, observations, résultats IA, calculs, estimations, reconstructions et hypothèses. Les résultats sensibles sont soumis à revue humaine. Les licences, la provenance et les limitations doivent rester attachées aux ressources distribuées.
+
+## Ce qu’on peut tester ensemble
+
+Un premier atelier peut tenir sur une feuille : à partir de deux cartes du même jour, les participants repèrent le contour issu d’une observation, la reconstitution faite après coup et les informations manquantes. Une structure qui anime déjà des ateliers peut aider à vérifier si les légendes sont compréhensibles et à adapter l’exercice à son public. Ce format n’exige ni installation ni participation à un programme existant.
 
 ## Besoins auxquels un partenaire peut contribuer
 
