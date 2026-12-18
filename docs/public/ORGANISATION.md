@@ -1,6 +1,6 @@
 # Organisation des dépôts FireViewer et UWD
 
-Le [guide des dépôts](REPOSITORIES.md#current-repository-inventory) tient l’inventaire vérifié le 5 décembre 2026 et indique les versions de source. L’organisation compte quatre dépôts publics et six à accès restreint. Map Builder / SIM relève de la cartographie et de la simulation génériques UWD.
+Le [guide des dépôts](REPOSITORIES.md#current-repository-inventory) tient l’inventaire vérifié le 18 décembre 2026 et indique les versions de source. L’organisation compte quatre dépôts publics et sept à accès restreint. Map Builder / SIM relève de la cartographie et de la simulation génériques UWD.
 
 ## Routage des changements
 
@@ -8,6 +8,7 @@ Le [guide des dépôts](REPOSITORIES.md#current-repository-inventory) tient l’
 - Incidents, permissions, persistance, décisions, audits et publication dans le backend FireViewer.
 - Interfaces d’incident et atlas dans le frontend FireViewer. Le site de l’association dispose de son propre dépôt.
 - Collecte et export dans Data, reconstruction dans Deterministic Perimeter et import/rejeu dans Simulation.
+- Jeu pédagogique dans Éducation, distinct du rejeu scientifique et sans dépendance au moteur SIM pour les règles du jeu.
 - Schémas d’échange dans Contracts, calculs de fusion et calibration dans Fire State.
 - Modèles, corpus et cartes hébergés dans leurs [dépôts Hugging Face](HUGGINGFACE.md).
 

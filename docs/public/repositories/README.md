@@ -10,12 +10,13 @@ Consulter l’[inventaire actuel et les versions](../REPOSITORIES.md#current-rep
 | [.github](github-profile.md) | Profil public et politiques de contribution. |
 | [fireviewer-contracts](fireviewer-contracts.md) | Contrats partagés et fixtures. |
 | [fireviewer-fire-state](fireviewer-fire-state.md) | États d’incendie, fusion et calibration. |
-| `fireviewer-data` | Collecte, qualification des preuves et export local versionné. |
-| `fireviewer-deterministic-perimeter` | Reconstruction, checkpoints et production du paquet SIM. |
-| `fireviewer-simulation` | Contrôle d’import et rejeu via Map Builder / SIM. |
+| [fireviewer-data](fireviewer-data.md) | Collecte, qualification des preuves et export local versionné. |
+| [fireviewer-deterministic-perimeter](fireviewer-deterministic-perimeter.md) | Reconstruction, checkpoints et production du paquet SIM. |
+| [fireviewer-simulation](fireviewer-simulation.md) | Contrôle d’import et rejeu via Map Builder / SIM. |
 | [fireviewer-backend](fireviewer-backend.md) | Incidents, droits, preuves, révisions et publication. |
 | [fireviewer-frontend](fireviewer-frontend.md) | Atlas et interfaces de contribution et de revue. |
 | [fireviewer-association-site](fireviewer-association-site.md) | Site institutionnel. |
+| [fireviewer-education-game](fireviewer-education-game.md) | Jeu pédagogique autonome en R&D. |
 
 ## Fiches de septembre 2026
 
