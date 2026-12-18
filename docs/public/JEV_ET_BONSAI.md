@@ -24,13 +24,11 @@ Les diagnostics d'erreur ne journalisent plus le message ou la réponse source.
 Validation ciblée combinée : 70 tests passent dans l'image GPU r5 sur CPU.
 Les nouvelles sources ne constituent pas encore une nouvelle image déployée.
 
-Les expérimentations Jev restent indépendantes et textuelles :
-https://github.com/fireviewer/fireviewer-jev-experiments
-Leur protocole compare une seule brique à la fois avec observations visuelles conservées.
+Les expérimentations Jev ont été menées séparément dans l’ancien dépôt `fireviewer/fireviewer-jev-experiments`, dont le lien public n’est plus actif. Le protocole comparait une seule brique à la fois, en conservant les observations visuelles.
 
 ## Dépôt dédié et pause
 
-La campagne 5–9 août 2025 porte sur 26 images au sol et 22 rapports. FV-01 : 48/48 réponses acceptées ; FV-02 : 44/48, quatre erreurs client conservées. Aucune comparaison quotidienne complète, aucun classement qualitatif. Les codes des douze contrats, le tableau, la collecte et les reçus expurgés sont publiés dans le dépôt dédié. La VM du laboratoire est arrêtée et ses données conservées.
+La campagne 5–9 août 2025 porte sur 26 images au sol et 22 rapports. FV-01 : 48/48 réponses acceptées ; FV-02 : 44/48, quatre erreurs client conservées. Aucune comparaison quotidienne complète, aucun classement qualitatif. Les codes des douze contrats, le tableau, la collecte et les reçus expurgés avaient été publiés dans le dépôt dédié. La VM du laboratoire est arrêtée et ses données conservées.
 
 ## Cohérence des paquets
 

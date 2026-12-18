@@ -6,7 +6,7 @@ The current public inventory, cards and immutable revisions are maintained on th
 
 **https://huggingface.co/fireviewer**
 
-The internal `fireviewer-model-lab` registry remains the project lifecycle reference. A resource does not become active merely because it exists on a public host.
+A resource does not become active merely because it exists on a public host. Historical repository references do not establish current availability.
 
 ## Status vocabulary
 

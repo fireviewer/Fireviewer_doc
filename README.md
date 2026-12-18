@@ -25,7 +25,7 @@ the pipeline.
 
 ## Découvrir FireViewer
 
-- [Présentation en une page](docs/public/presentations/PRESENTATION_1_PAGE.md), [pitchs](docs/public/presentations/PITCHS.md) et [partenaires/financeurs](docs/public/presentations/PRESENTATION_PARTENAIRES_FINANCEURS.md).
+- [Présentation en une page](docs/public/presentations/PRESENTATION_1_PAGE.md) et [présentation partenaires et financeurs](docs/public/presentations/PRESENTATION_PARTENAIRES_FINANCEURS.md).
 - [Présentation technique](docs/public/presentations/PRESENTATION_TECHNIQUE.md) et [gouvernance/droits](docs/public/presentations/GOUVERNANCE_ET_DROITS.md).
 - [Dépôts et responsabilités](docs/public/REPOSITORIES.md) et [fiches des composants](docs/public/repositories/README.md).
 - [Guide des modèles, corpus et résultats](docs/public/HUGGINGFACE.md) et [présentation Hugging Face](https://huggingface.co/spaces/fireviewer/README).
@@ -82,7 +82,7 @@ See:
 - [Repository hygiene](docs/public/REPOSITORY_HYGIENE.md)
 - [Data governance](docs/public/DATA_GOVERNANCE.md)
 - [Map Builder boundary](docs/public/MAP_BUILDER.md)
-- [Web atlas](docs/public/WEB_MAPS.md)
+- [Atlas web : vérifications et captures de septembre 2026](docs/public/WEB_MAPS.md)
 
 ## Models, datasets and measured maps
 
