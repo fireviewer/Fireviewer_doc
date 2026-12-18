@@ -2,7 +2,7 @@
 
 ## Objet
 
-FIRE-VIEWER travaille à rendre l’histoire d’un incendie lisible : comment la zone documentée évolue, d’où viennent les contours et ce qui reste inconnu entre deux observations. L’association développe des outils de simulation, de cartographie et de reconstitution pour deux usages à terme : des ateliers pédagogiques participatifs et un atlas public des incendies passés. Le projet est encore en R&D ; il ne fournit pas de service d’alerte.
+FIRE-VIEWER mène deux chantiers de R&D. Le premier étudie l’évolution d’incendies de végétation à partir de sources datées et de simulations de recherche. Le second prépare un jeu d’atelier, où les participants prennent des décisions face à une crise fictive et en explorent les conséquences. Le jeu n’est pas un rejeu scientifique. Le projet ne fournit pas de service d’alerte.
 
 ## Valeur d'intérêt général
 
@@ -38,4 +38,4 @@ Un financement peut rendre un travail possible ou accélérer une action, mais n
 
 ## État du projet
 
-FireViewer dispose d’un atlas documenté, de composants de collecte, de reconstruction et de rejeu, ainsi que de corpus et modèles publics. Le projet reste au stade du prototype de recherche. Les objectifs d’un partenariat peuvent s’appuyer sur les [résultats datés](../HUGGINGFACE.md) et les [parcours à qualifier](../STATUS.md).
+FireViewer dispose de composants de collecte, de reconstruction et de rejeu, ainsi que de corpus et modèles publics. Le projet reste au stade du prototype de recherche. Les objectifs d’un partenariat peuvent s’appuyer sur les [résultats datés](../HUGGINGFACE.md) et les [parcours à qualifier](../STATUS.md).

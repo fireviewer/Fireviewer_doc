@@ -28,7 +28,9 @@ The historical snapshot is preserved as its original Git blob. Its headings cont
 | Area | Documented state |
 | --- | --- |
 | Local research chain | Data collects and qualifies evidence, Deterministic Perimeter produces dated checkpoints and a SIM package, and Simulation checks import and controls replay through the external Map Builder / SIM engine. Web integration and end-to-end qualification remain open. |
+| Educational game | Separate R&D for fictional crisis workshops. The game uses exported maps and does not depend on the atlas or the SIM solver. |
 | Web application | The backend owns incident identity, rights, revisions, review and publication. The frontend provides views and contribution interfaces. Current deployment availability is unverified. |
+| Historical atlas | Consultation of previously published cases. Outside current game and simulation priorities; not required for package-based replay. September verification and captures remain in the [atlas record](WEB_MAPS.md). |
 | Shared libraries | Contracts and Fire State declare version 0.1.3. See [repository inventory and versions](REPOSITORIES.md). |
 | Vision | The [current HF catalogue](HUGGINGFACE.md) identifies standalone detectors, visual-context classification and the V3 corpora. The v2.5 cascade remains a historical reference. |
 | Evaluation | The external filtered detector benchmark and the YOLO11m E10 training validation use different populations. Their [protocols and results](HUGGINGFACE.md#résultats-et-protocoles) are documented separately. |

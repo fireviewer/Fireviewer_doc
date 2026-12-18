@@ -6,9 +6,9 @@ Le [guide des dépôts](REPOSITORIES.md#current-repository-inventory) tient l’
 
 - Cartographie, packaging géographique et moteur de simulation générique dans Map Builder / SIM (UWD).
 - Incidents, permissions, persistance, décisions, audits et publication dans le backend FireViewer.
-- Interfaces d’incident et atlas dans le frontend FireViewer. Le site de l’association dispose de son propre dépôt.
+- Interfaces web de contribution, revue et consultation dans le frontend. L’atlas historique est une vitrine distincte, hors priorités actuelles. Le site de l’association dispose de son propre dépôt.
 - Collecte et export dans Data, reconstruction dans Deterministic Perimeter et import/rejeu dans Simulation.
-- Jeu pédagogique dans Éducation, distinct du rejeu scientifique et sans dépendance au moteur SIM pour les règles du jeu.
+- Jeu dans Éducation : les décisions s’appliquent à une crise fictive selon les règles propres au jeu. Les cartes sont importées depuis des exports de Map Builder. Une partie ne dépend ni de SIM, ni du service Map Builder, ni de l’atlas.
 - Schémas d’échange dans Contracts, calculs de fusion et calibration dans Fire State.
 - Modèles, corpus et cartes hébergés dans leurs [dépôts Hugging Face](HUGGINGFACE.md).
 
