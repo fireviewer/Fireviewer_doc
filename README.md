@@ -2,7 +2,7 @@
 
 Voir [ORGANISATION.md](ORGANISATION.md) pour les responsabilités, le dépôt de commit et la reprise du travail.
 
-**Research tools for mapping, reconstructing and simulating wildfires.** The long-term goal is to support hands-on educational workshops and a public archive where people can explore the documented evolution of past fires. The tools remain in research and development.
+**Cartographier et reconstituer des incendies de végétation, et apprendre à décider dans une crise fictive.** FireViewer mène deux chantiers de R&D distincts : une chaîne de recherche et de simulation, et un jeu pour des ateliers pédagogiques.
 
 FireViewer is a maintainer-led research and engineering project. Its application
 and domain components are maintained in dedicated `fireviewer` repositories.
@@ -36,6 +36,17 @@ Site institutionnel : [fire-viewer.fr](https://fire-viewer.fr). La date de revue
 ## Historique des révisions d’incident
 
 [Révisions d’incident : contrats, interfaces et limites de qualification](docs/public/INCIDENT_REVISIONS.md), état des sources au 23 septembre 2026.
+
+## À quoi sert chaque outil ?
+
+| Outil | Usage |
+| --- | --- |
+| Chaîne Data → Perimeter → Simulation | Reconstruire un incendie à partir de données datées, puis rejouer un scénario avec SIM à des fins de recherche. |
+| Jeu pédagogique | Explorer les conséquences de décisions dans une crise fictive. Le jeu calcule ses parties avec ses propres règles. |
+| Map Builder | Préparer les cartes exportées qu’utilisent les outils selon leurs besoins. Le jeu n’appelle ni Map Builder ni SIM pendant une partie. |
+| Atlas web historique | Consulter des cas déjà publiés. Cette vitrine n’est ni une brique du jeu, ni une dépendance du rejeu local sur paquet, et ne fait pas partie des priorités actuelles. |
+
+[Responsabilités et échanges entre outils](docs/public/ARCHITECTURE.md).
 
 ## Public source components
 

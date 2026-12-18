@@ -33,9 +33,13 @@ flowchart LR
 
 Each step has a local entry point and exchanges versioned files. The chain can run without the FireViewer web API or a shared database. The Simulation command checks and replays a compatible package through an existing Map Builder / SIM instance. The simulator and generic cartography belong to that external component.
 
+## Independent educational game
+
+The educational game explores the consequences of decisions in fictional emergencies. It imports previously exported maps from Map Builder and applies its own rules. A session does not call Map Builder, the SIM solver or the web atlas. Sharing terrain data does not couple the game to a scientific replay.
+
 ## Web application and shared libraries
 
-The backend owns incident identity, durable evidence, permissions, human review, revisions and publication. The frontend consumes published artifacts and APIs for atlas, contribution and review. A connection between research results and the web publication process needs its own integration evidence.
+The backend owns incident identity, durable evidence, permissions, human review, revisions and publication. The frontend consumes published artifacts and APIs for consultation, contribution and review. The historical web atlas presents dated case material and is outside the current game and simulation priorities. The package-based SIM replay does not rely on it. A separate, legacy research input can read published perimeters for explicitly configured cases; that path is not a dependency of the general replay or the game.
 
 | Component | Responsibility |
 | --- | --- |
@@ -45,7 +49,8 @@ The backend owns incident identity, durable evidence, permissions, human review,
 | `fireviewer-contracts` | Versioned schemas and shared data contracts. |
 | `fireviewer-fire-state` | State calculation, fusion, calibration and evaluation. |
 | `fireviewer-backend` | Incident records, permissions, audit and publication. |
-| `fireviewer-frontend` | Contribution, review and public 2D/3D exploration. |
+| `fireviewer-frontend` | Web contribution, review and consultation of published records. |
+| `fireviewer-education-game` | Independent fictional-crisis game using exported maps, not scientific replay outputs. |
 | `unicornwhodev/map-builder` | External geographic package producer and SIM engine. |
 
 ## Evidence acquisition

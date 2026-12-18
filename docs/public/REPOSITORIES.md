@@ -23,7 +23,7 @@ The FireViewer organisation lists eleven repositories as of 18 December 2026. Fo
 | `fireviewer-deterministic-perimeter` | Local perimeter reconstruction, checkpoints and SIM packages | Restricted · 0.1.0 |
 | `fireviewer-simulation` | Import validation and replay via an external Map Builder / SIM instance | Restricted · 0.1.0 |
 | `fireviewer-backend` | Incident records, accounts, permissions, review, audit and publication | Restricted · 0.1.6 |
-| `fireviewer-frontend` | Atlas, contribution, administration and review | Restricted · 1.0.4 |
+| `fireviewer-frontend` | Web consultation, contribution, administration and review; historical atlas | Restricted · 1.0.4 |
 | `fireviewer-association-site` | Institutional website | Restricted |
 | `fireviewer-education-game` | Educational game for fictional crises, separate from scientific replay | Restricted · design and development |
 
@@ -37,7 +37,7 @@ FireViewer attaches requests to existing incidents, controls access and dispatch
 
 Terrain packages can be published automatically after technical acceptance. Sensitive AI/LLM results retain human validation. These distinct publication paths must not be collapsed into either “everything is automatic” or “every terrain package requires an AI review”.
 
-For local replay, FireViewer Simulation uses the separately managed Map Builder / SIM engine and the map package referenced by the Perimeter export.
+For local package-based replay, FireViewer Simulation uses the separately managed Map Builder / SIM engine and the map package referenced by the Perimeter export, not the web atlas. The educational game imports exported Map Builder maps and uses its own rules. The historical atlas is a separate consultation surface, outside the current development priorities.
 
 ## Historical repositories — not active components
 

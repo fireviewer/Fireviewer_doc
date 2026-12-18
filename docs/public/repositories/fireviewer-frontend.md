@@ -6,7 +6,7 @@
 
 ## Rôle
 
-Application navigateur pour atlas public, contribution, revue, administration, chronologie et exploration 2D/3D.
+Application navigateur pour la consultation des dossiers publiés, la contribution, la revue et l’administration. L’atlas historique documente des cas passés ; il ne fait partie ni du jeu, ni du rejeu scientifique sur paquet, et n’est pas une priorité actuelle.
 
 ## État documenté au 19 septembre 2026
 

@@ -2,13 +2,13 @@
 
 ## Mission
 
-FireViewer développe des outils de simulation, de cartographie et de reconstitution des incendies de végétation. L’objectif est de proposer des ateliers où le public peut apprendre à lire les traces d’un feu, et un atlas public pour consulter l’évolution documentée des incendies passés. Ces outils sont en recherche et développement.
+FireViewer développe des outils de cartographie, de reconstitution et de simulation des incendies de végétation. L’association mène aussi un chantier de jeu pédagogique : des ateliers où l’on explore les conséquences de décisions prises dans une crise fictive. Les deux chantiers sont en R&D et fonctionnent séparément.
 
 ## Ce que fait FireViewer
 
 FireViewer assemble plusieurs familles de données : sources officielles et publiques, images et vidéos autorisées, observations satellitaires, données géographiques et contributions. Ces éléments sont normalisés, analysés, recoupés et conservés avec leur provenance, leur date, leur niveau d'incertitude et leurs révisions.
 
-Les travaux s’organisent autour d’une chaîne de collecte et de qualification des preuves, de reconstruction de périmètres et de rejeu de scénarios. Des fichiers versionnés relient ces étapes. Le rejeu de recherche s’appuie sur le moteur générique externe Map Builder / SIM. Les ateliers visent à faire distinguer une observation, une reconstruction et ce que les sources ne permettent pas de conclure.
+Les travaux s’organisent autour d’une chaîne de collecte et de qualification des preuves, de reconstruction de périmètres et de rejeu de scénarios. Des fichiers versionnés relient ces étapes. Le rejeu de recherche s’appuie sur le moteur générique externe Map Builder / SIM. Le jeu utilise des cartes exportées de Map Builder, sans dépendre de SIM ni de l’atlas web.
 
 Les publications couvrent aussi la détection des flammes et fumées, la classification du contexte visuel, les corpus annotés et les scènes mesurées. Le corpus Fire & Smoke V3 de référence contient **130 444 images** et **160 159 boîtes**. Les études de distance et de géolocalisation cherchent à relier des indices visuels à des informations de caméra et de terrain.
 
